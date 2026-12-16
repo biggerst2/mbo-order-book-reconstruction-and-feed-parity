@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "v5-armored-ensemble"
+version = "0.0.1"
+description = "V5 Armored Ensemble — implementation per the V5 build plan (not included)."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["v5*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra --strict-markers --strict-config"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+no_implicit_optional = true
+files = ["v5"]

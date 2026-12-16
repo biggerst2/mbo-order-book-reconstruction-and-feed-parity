@@ -1,0 +1,34 @@
+modes:
+  raw:
+    type: raw
+
+  same_ts_price_side:
+    type: same_ts_price_side
+
+  microburst_1ms:
+    type: microburst
+    window_ms: 1
+    same_side: true
+    same_price: true
+
+  microburst_5ms:
+    type: microburst
+    window_ms: 5
+    same_side: true
+    same_price: false
+    max_price_gap_ticks: 1
+
+  sweep_10ms:
+    type: sweep_chain
+    window_ms: 10
+    same_side: true
+    allow_price_walk: true
+    max_gap_ms: 2
+
+  sweep_chain_orderflow_path:
+    type: sweep_chain
+    window_ms: 15
+    same_side: true
+    allow_price_walk: true
+    require_continuous_liquidity_take: true
+    max_level_gap_ticks: 1

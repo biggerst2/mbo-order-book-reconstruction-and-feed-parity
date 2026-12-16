@@ -1,0 +1,65 @@
+======================================================================
+FEED PARITY AUDIT — NQ 2026-04-15 RTH 13:30-20:00 UTC
+Databento MBO  vs  Rithmic MBO   (Top-5 book state, ±1 ms join)
+======================================================================
+
+Joined snapshots:          432,914
+Databento unique-ms snaps: 2,931,781  (unmatched: 2,498,867)
+Rithmic   unique-ms snaps: 1,758,144
+
+---- headline numbers ----
+Top-5 PRICE   exact match: 6.072%   (gate >=95%)  FAIL
+Top-5 SIZE    exact match: 0.003%   (gate >=90%)  FAIL
+Top-5 OVERALL exact match: 0.003%
+
+VERDICT: FEED_DIVERGENT
+Price gate FAILED (6.07% < 95%). Feed-level divergence explains the Apr 15 parity gap. Backtest PF is an UNRELIABLE predictor of live PnL until either (a) features are aligned to live feed characteristics, or (b) model uncertainty is widened to cover the divergence.
+
+---- per-level breakdown ----
+Level    Price%    Size%
+bid[0]    10.67    21.70
+bid[1]    10.68    20.05
+bid[2]    10.68    22.02
+bid[3]    10.69    21.57
+bid[4]    10.68    21.93
+ask[0]    10.59    21.34
+ask[1]    10.59    19.84
+ask[2]    10.60    22.33
+ask[3]    10.60    21.97
+ask[4]    10.59    21.70
+
+---- hourly breakdown (30-min bins) ----
+bin              n    price%     size%      all%
+13:30       71,487     2.610     0.000     0.000
+14:00       43,851     3.051     0.000     0.000
+14:30       35,868     5.280     0.000     0.000
+15:00       30,178     4.868     0.000     0.000
+15:30       25,412     6.953     0.016     0.016
+16:00       18,885     8.891     0.011     0.011
+16:30       55,708     4.423     0.000     0.000
+17:00       23,145     7.665     0.004     0.004
+17:30       17,720    10.011     0.006     0.006
+18:00       31,330     7.332     0.000     0.000
+18:30       19,614    11.961     0.010     0.010
+19:00       19,116    12.042     0.005     0.005
+19:30       40,600     8.167     0.005     0.005
+
+---- mismatch distribution ----
+Total mismatches : 432,901 (99.997%)
+  price-only     : 0 (0.000%)
+  size-only      : 26,273 (6.069%)
+  both           : 406,628 (93.928%)
+
+---- cluster analysis ----
+open_13_30_14_00: n=71,487  overall_pct=0.000  share_of_all_mismatches=16.51%
+close_19_30_20_00: n=40,600  overall_pct=0.005  share_of_all_mismatches=9.38%
+
+---- transient BBO size=0 ----
+DB  BBO size=0 ms:   0 (0.000%)
+Rith BBO size=0 ms:  0 (0.000%)
+Both zero same ms:   0
+DB only zero:        0
+Rith only zero:      0
+
+Runtime: 10.2s
+======================================================================

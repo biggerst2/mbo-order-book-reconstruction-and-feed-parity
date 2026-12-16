@@ -1,0 +1,17 @@
+/data/
+vendor_proto/
+vendor_proto_src/
+*.parquet
+*.dbn
+*.dbn.zst
+*.pb.zst
+*.zst
+*.npz
+*.csv.zst
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+.env
+.env.*

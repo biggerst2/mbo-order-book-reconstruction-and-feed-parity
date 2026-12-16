@@ -1,0 +1,161 @@
+{
+  "joined_rows": 432914,
+  "top5_price_exact_pct": 6.071875707415329,
+  "top5_size_exact_pct": 0.0030029058889294406,
+  "top5_overall_exact_pct": 0.0030029058889294406,
+  "per_level_price_match_pct": {
+    "bb_0": 10.667476681280808,
+    "bb_1": 10.67556142790485,
+    "bb_2": 10.679719297597213,
+    "bb_3": 10.686880073178507,
+    "bb_4": 10.680412275879274,
+    "ba_0": 10.589863113690017,
+    "ba_1": 10.592866019578945,
+    "ba_2": 10.595637932707188,
+    "ba_3": 10.595637932707188,
+    "ba_4": 10.59263502681826
+  },
+  "per_level_size_match_pct": {
+    "bb_0": 21.702231852053757,
+    "bb_1": 20.05017162762119,
+    "bb_2": 22.017074984869975,
+    "bb_3": 21.56571513048781,
+    "bb_4": 21.926987808202092,
+    "ba_0": 21.34072818157879,
+    "ba_1": 19.841816157481624,
+    "ba_2": 22.331225139404133,
+    "ba_3": 21.96764253408298,
+    "ba_4": 21.702924830335817
+  },
+  "hourly": [
+    {
+      "hour_bin": "13:30",
+      "n": 71487,
+      "price_exact_pct": 2.6102648033908262,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "14:00",
+      "n": 43851,
+      "price_exact_pct": 3.051241704864199,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "14:30",
+      "n": 35868,
+      "price_exact_pct": 5.280472844875655,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "15:00",
+      "n": 30178,
+      "price_exact_pct": 4.867784478759361,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "15:30",
+      "n": 25412,
+      "price_exact_pct": 6.953407838816307,
+      "size_exact_pct": 0.015740594994490792,
+      "overall_pct": 0.015740594994490792
+    },
+    {
+      "hour_bin": "16:00",
+      "n": 18885,
+      "price_exact_pct": 8.890653958167858,
+      "size_exact_pct": 0.010590415673815199,
+      "overall_pct": 0.010590415673815199
+    },
+    {
+      "hour_bin": "16:30",
+      "n": 55708,
+      "price_exact_pct": 4.423063114812954,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "17:00",
+      "n": 23145,
+      "price_exact_pct": 7.6647224022467055,
+      "size_exact_pct": 0.004320587599913588,
+      "overall_pct": 0.004320587599913588
+    },
+    {
+      "hour_bin": "17:30",
+      "n": 17720,
+      "price_exact_pct": 10.011286681715575,
+      "size_exact_pct": 0.00564334085778781,
+      "overall_pct": 0.00564334085778781
+    },
+    {
+      "hour_bin": "18:00",
+      "n": 31330,
+      "price_exact_pct": 7.331631024577083,
+      "size_exact_pct": 0.0,
+      "overall_pct": 0.0
+    },
+    {
+      "hour_bin": "18:30",
+      "n": 19614,
+      "price_exact_pct": 11.960844294891404,
+      "size_exact_pct": 0.010196798205363516,
+      "overall_pct": 0.010196798205363516
+    },
+    {
+      "hour_bin": "19:00",
+      "n": 19116,
+      "price_exact_pct": 12.042268256957522,
+      "size_exact_pct": 0.0052312199204854574,
+      "overall_pct": 0.0052312199204854574
+    },
+    {
+      "hour_bin": "19:30",
+      "n": 40600,
+      "price_exact_pct": 8.167487684729064,
+      "size_exact_pct": 0.0049261083743842365,
+      "overall_pct": 0.0049261083743842365
+    }
+  ],
+  "mismatch_distribution": {
+    "total_snapshots": 432914,
+    "total_mismatches": 432901,
+    "mismatch_pct": 99.99699709411107,
+    "price_only_count": 0,
+    "price_only_pct": 0.0,
+    "size_only_count": 26273,
+    "size_only_pct": 6.068872801526401,
+    "both_count": 406628,
+    "both_pct": 93.92812429258467
+  },
+  "clusters": {
+    "open_13_30_14_00": {
+      "n": 71487,
+      "overall_pct": 0.0,
+      "mismatch_share_vs_whole": 16.51347536734727
+    },
+    "close_19_30_20_00": {
+      "n": 40600,
+      "overall_pct": 0.0049261083743842365,
+      "mismatch_share_vs_whole": 9.378125714655313
+    }
+  },
+  "transient_bbo_size_zero": {
+    "db_bbo_size_zero_count": 0,
+    "db_bbo_size_zero_pct": 0.0,
+    "rith_bbo_size_zero_count": 0,
+    "rith_bbo_size_zero_pct": 0.0,
+    "both_zero_same_ms": 0,
+    "db_only_zero": 0,
+    "rith_only_zero": 0
+  },
+  "db_snapshots_total": 2931781,
+  "rith_snapshots_total": 1758144,
+  "db_snapshots_unmatched": 2498867,
+  "tolerance_ms": 1,
+  "verdict": "FEED_DIVERGENT",
+  "diagnosis": "Price gate FAILED (6.07% < 95%). Feed-level divergence explains the Apr 15 parity gap. Backtest PF is an UNRELIABLE predictor of live PnL until either (a) features are aligned to live feed characteristics, or (b) model uncertainty is widened to cover the divergence."
+}

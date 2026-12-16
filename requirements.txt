@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+pyyaml
+zstandard
+sortedcontainers
+databento      # Databento client library, used to read .dbn files
+protobuf       # plus the broker's generated protobuf stubs, which are not included
+pytest

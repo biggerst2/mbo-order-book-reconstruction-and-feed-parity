@@ -1,0 +1,27 @@
+features:
+  trade:
+    - trade_count
+    - avg_trade_size
+    - median_trade_size
+    - signed_volume
+    - delta_5s
+    - delta_30s
+    - trade_sign_acf_1
+    - trade_sign_acf_2
+    - same_side_run_length
+    - burst_volume
+
+  book:
+    - spread
+    - effective_spread
+    - bid_size_1
+    - ask_size_1
+    - depth_imbalance_l1
+    - depth_imbalance_l10
+
+  sweep:
+    - sweep_detected
+    - sweep_levels
+    - sweep_volume
+    - sweep_speed_ms
+    - reclaim_after_sweep

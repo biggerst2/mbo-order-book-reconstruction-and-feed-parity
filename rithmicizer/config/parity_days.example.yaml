@@ -1,0 +1,40 @@
+# Multi-day parity pipeline manifest.
+#
+# Each entry under `days` triggers one end-to-end run of:
+#   01 canonical (DB)  →  data/canonical/db_{YYYYMMDD}_rth_v2.parquet
+#   02 canonical (Rithmic) →  data/canonical/rith_{YYYYMMDD}_rth.parquet
+#   03 mode events  →  data/mode_events/{db|rith}_{YYYYMMDD}_rth{_v2,}/
+#   04 mode features  →  data/mode_features/{db|rith}_{YYYYMMDD}_rth{_v2,}/
+#
+# The pipeline is idempotent: stages whose output files already exist are
+# skipped. Pass --rebuild to force all stages to rerun.
+
+sessions_config: config/sessions.yaml
+modes_config: config/modes.yaml
+feature_config: config/feature_set_core.yaml
+
+defaults:
+  start_time_utc: "13:30:00"   # 09:30 America/New_York (RTH open)
+  end_time_utc:   "20:00:00"   # 16:00 America/New_York (RTH close)
+  session_tag: rth
+  feature_timestamp_field: ts_event_ns
+  feature_bin_size: 1s
+
+days:
+  - date: 2026-04-15
+    db_input:     data/raw/NQ_MBO_2026-04-15.dbn.zst
+    db_symbol:    NQM6
+    rith_trades:  data/raw/trades_20260415.parquet
+    rith_bbo:     data/raw/bbo_20260415.parquet
+
+  - date: 2026-04-16
+    db_input:     data/raw/NQ_MBO_2026-04-16.dbn.zst
+    db_symbol:    NQM6
+    rith_trades:  data/raw/trades_20260416.parquet
+    rith_bbo:     data/raw/bbo_20260416.parquet
+
+  - date: 2026-04-17
+    db_input:     data/raw/NQ_MBO_2026-04-17.dbn.zst
+    db_symbol:    NQM6
+    rith_trades:  data/raw/trades_20260417.parquet
+    rith_bbo:     data/raw/bbo_20260417.parquet

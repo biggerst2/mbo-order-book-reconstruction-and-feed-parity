@@ -1,0 +1,43 @@
+{
+  "symbol": "NQM6",
+  "date": "2026-04-28",
+  "coverage_tag": "v1.5-relaxed",
+  "bin_size_seconds": 1,
+  "rithmic_latency": {
+    "n": 23663900,
+    "median_ms": 1598.54695,
+    "p95_ms": 17018.378690000016,
+    "p99_ms": 25979.042309,
+    "min_ms": 902.672111,
+    "max_ms": 107101.578197,
+    "mean_ms": 4092.2303898451128
+  },
+  "databento_latency": {
+    "n": 19536269,
+    "median_ms": 0.101078,
+    "p95_ms": 0.69809,
+    "p99_ms": 2.230271280000001,
+    "min_ms": 0.070441,
+    "max_ms": 79.787537,
+    "mean_ms": 0.23724199267396695
+  },
+  "bbo_parity": {
+    "n_aligned_bins": 23400,
+    "median_diff_ticks": 0.0,
+    "p95_abs_diff_ticks": 9.0,
+    "p99_abs_diff_ticks": 73.0049999999992,
+    "spread_diff_median_ticks": 0.0,
+    "spread_diff_p95_ticks": 0.0
+  },
+  "count_parity": {
+    "n_bins": 23400,
+    "trade_count_corr": 0.8010754990721445,
+    "volume_corr": 0.819013610907805
+  },
+  "feature_correlation": null,
+  "feature_ic_sign_stability": null,
+  "model_signal_correlation": null,
+  "action_parity_pct": null,
+  "paper_pnl_parity": null,
+  "quarantined_features": []
+}

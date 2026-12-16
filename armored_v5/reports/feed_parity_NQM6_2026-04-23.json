@@ -1,0 +1,20 @@
+{
+  "symbol": "NQM6",
+  "date": "2026-04-23",
+  "coverage_tag": "v1.5-relaxed",
+  "bin_size_seconds": 1,
+  "rithmic_latency": null,
+  "databento_latency": null,
+  "bbo_parity": null,
+  "count_parity": {
+    "n_bins": 23400,
+    "trade_count_corr": NaN,
+    "volume_corr": NaN
+  },
+  "feature_correlation": null,
+  "feature_ic_sign_stability": null,
+  "model_signal_correlation": null,
+  "action_parity_pct": null,
+  "paper_pnl_parity": null,
+  "quarantined_features": []
+}
